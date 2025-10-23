@@ -18,7 +18,7 @@ A polished Tkinter desktop game featuring the extended ruleset (RPSLS), emoji-ri
 
 - Rock crushes Scissors and crushes Lizard
 - Paper covers Rock and disproves Spock
-- Scissors cuts Paper and decapitates Lizard
+- Scissors cut Paper and decapitates Lizard
 - Lizard eats Paper and poisons Spock
 - Spock vaporizes Rock and smashes Scissors
 
@@ -51,7 +51,7 @@ If you prefer not to use a venv, you can run directly:
 python .\main.py
 ```
 
-Notes
+### Notes
 
 - On Windows, the official Python installer bundles Tkinter, so no extra install is usually required.
 - On Linux/macOS, ensure Tk is available (e.g., Debian/Ubuntu: `sudo apt install python3-tk`).

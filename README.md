@@ -56,7 +56,6 @@ python .\main.py
 - On Windows, the official Python installer bundles Tkinter, so no extra install is usually required.
 - On Linux/macOS, ensure Tk is available (e.g., Debian/Ubuntu: `sudo apt install python3-tk`).
 
-
 ## 🖱️ How to play
 
 1. Click one of the five buttons (Rock/Paper/Scissors/Lizard/Spock).
